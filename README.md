@@ -120,12 +120,10 @@ Main hyperparameters (defined at the top of the script):
 | Melanoma ROC-AUC | _TBD_ |
 | Malignant-vs-benign ROC-AUC | _TBD_ |
 
-You can also add screenshots of the confusion matrix and Grad-CAM figures here, for example:
+The confusion matrix and Grad-CAM figures:
 
-```markdown
 ![Confusion matrix](images/confusion_matrix.png)
 ![Grad-CAM examples](images/gradcam.png)
-```
 
 ## Demo
 
